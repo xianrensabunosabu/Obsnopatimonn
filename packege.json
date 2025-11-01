@@ -1,0 +1,14 @@
+{
+  "name": "mini-obs",
+  "version": "1.0.0",
+  "description": "Browser-based OBS alternative with mirroring and chat",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "ws": "^8.15.1"
+  }
+}
