@@ -1,14 +1,14 @@
 {
-  "name": "mini-obs",
+  "name": "mini-obs-youtube",
   "version": "1.0.0",
-  "description": "Browser-based OBS alternative with mirroring and chat",
-  "main": "server.js",
   "type": "module",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.19.0",
+    "fluent-ffmpeg": "^2.1.2",
     "ws": "^8.15.1"
   }
 }
